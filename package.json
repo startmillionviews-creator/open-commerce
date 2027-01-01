@@ -1,0 +1,13 @@
+{
+  "name": "open-commerce",
+  "version": "0.1.0",
+  "description": "A small open-source headless commerce backend: products, carts, checkout and orders over a REST API. Zero dependencies.",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node test/smoke.js"
+  },
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}
